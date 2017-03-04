@@ -13,24 +13,30 @@ Powers
 Win states
 
 Global abilities:
+```
 const abilities = new Set('canKill','canReveal','canHeal','canSpeak');
-
+```
 Global constraints:
+```
 const constraints = new Set('nightOnly','dayOnly','anytime');
+```
 
 Global alignment:
+```
 const alignment = new Set('mafia','village','neutral')
+```
 
 Global statuses:
+```
 const statuses = new Set('alive','dead','sleeping','awake');
-
+```
 Global cycle:
+```
 const cycle = ['day','night'];
-
-
+```
 
 Powers:
-subset of global with restrictions:
+combination of global abilities + constraints + alignment
 
 ex: 
 ```
@@ -41,29 +47,37 @@ killer = {
 }
 ```
 
+```
 dayChat = {
     abilities: ['canChat'],
-    constraints: ['dayOnly','anyone']
+    constraints: ['dayOnly'],
+    alignment: ['anyone']
 }
-
+```
+```
 nightChat = {
     abilities: ['canChat'],
-    constraints: ['nightOnly','mafiaOnly']
+    constraints: ['nightOnly'],
+    alignment: ['mafia']
 }
-
+```
+```
 investigator = {
     abilities: ['canReveal'],
-    constraints: ['nightOnly','villageOnly']
+    constraints: ['nightOnly'],
+    alignment: ['village']
 }
-
+```
 protector = {
     abilities: ['canHeal'],
-    constraints: ['nightOnly','villageOnly']
+    constraints: ['nightOnly'],
+    alignment: ['village']
 }
 
 
 
 Roles:
+```
 const roles = {
     village: {
         cop: {
@@ -82,8 +96,9 @@ const roles = {
         }
     }
 }
-
+```
 Global rulesets:
+```
 const rulesets = {
     standard: {
         startNight: 'night';
@@ -104,8 +119,9 @@ const rulesets = {
             ]
     }
 }
+```
 
-Game instance:
+
 
 
 
