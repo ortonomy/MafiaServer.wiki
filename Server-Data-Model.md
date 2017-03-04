@@ -33,11 +33,13 @@ Powers:
 subset of global with restrictions:
 
 ex: 
-`killer = {`
-    `abilities: ['canKill'],`
-    `constraints: ['nightOnly'],`
-    `alignment: ['mafia']`
-`}`
+```
+killer = {
+    abilities: ['canKill'],
+    constraints: ['nightOnly'],
+    alignment: ['mafia']
+}
+```
 
 dayChat = {
     abilities: ['canChat'],
