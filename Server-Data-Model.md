@@ -68,12 +68,13 @@ investigator = {
     alignment: ['village']
 }
 ```
+```
 protector = {
     abilities: ['canHeal'],
     constraints: ['nightOnly'],
     alignment: ['village']
 }
-
+```
 
 
 Roles:
